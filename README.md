@@ -277,3 +277,4 @@ This repository compiles a list of seminal and cutting-edge papers that explore 
 - [Awesome-LLMs-for-Video-Understanding](https://github.com/yunlong10/Awesome-LLMs-for-Video-Understanding)
 - [VLM-Eval: A General Evaluation on Video Large Language Models](https://github.com/zyayoung/Awesome-Video-LLMs)
 - [LLMs Meet Multimodal Generation and Editing: A Survey](https://github.com/YingqingHe/Awesome-LLMs-meet-Multimodal-Generation)
+- [Awesome Embodied AI (robot-learning datasets and benchmarks)](https://github.com/fendouai/awesome-embodied-ai)
